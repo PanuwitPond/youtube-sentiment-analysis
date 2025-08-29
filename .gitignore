@@ -1,0 +1,22 @@
+echo "# Ignore sensitive files
+.env
+hf_*.json
+upload_to_huggingface.py
+
+# Ignore model files (too large for GitHub)
+saved_models/
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db" > .gitignore
